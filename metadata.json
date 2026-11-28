@@ -1,0 +1,6 @@
+{
+  "name": "Omkar & Aishwarya — Royal Maharashtrian Wedding Invitation",
+  "description": "An interactive Royal Maharashtrian Peshwai-inspired wedding invitation website for Omkar and Aishwarya on Sunday, 06 December 2026 in Gokak, Karnataka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
